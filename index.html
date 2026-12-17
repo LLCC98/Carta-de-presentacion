@@ -1389,7 +1389,7 @@ const FLOWS=[
        bad?[S('ko','Propuesta descartada: el agente no la ve',[],{res:'err',alert:'motivo-inventado'})]:[S('ok','Propuesta mostrada al agente',[],{res:'ok'})],
        bad?{err:true}:{ok:true})],{ai:true,dwell:1100})])])])]};}},
 
-{id:'eff',name:'EFFstein, agente de macros',st:'prod',stt:'En producción',
+{id:'eff',name:'EFFstein, agente de macros · Proyecto colaborativo',st:'prod',stt:'En producción',
  blurb:'Un chat con IA recoge la petición de una macro de Zendesk. Una lógica determinista valida los datos y decide si se aplica sola o si pasa a una persona, según el riesgo.',
  stack:['n8n','Claude Haiku vía LiteLLM','Zendesk API','ClickUp','Google Sheets'],
  facts:[['165','nodos y 14 notas'],['1:00','carga diaria de la caché'],['0','acciones que ejecuta el modelo']],
