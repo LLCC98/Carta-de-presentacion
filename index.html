@@ -1431,7 +1431,7 @@ const FLOWS=[
   const src=(id,l,o)=>S(id,l,[S('inv','Cruza inventario, Personio y última actividad',after(),{join:{key:'inv',n:3}})],o);
   return {title:`${n} cuentas`,roots:[src('zd','Lee los agentes de las 5 instancias'),src('otros',bad?'Aircall no responde: sigue con el resto de herramientas':'Lee ClickUp, Confluence, Aircall y Salesforce',{err:bad}),src('per','Lee altas y bajas de Personio')]};}},
 
-{id:'trad',name:'Traductor de lenguas cooficiales',st:'prod',stt:'En producción',
+{id:'trad',name:'Traductor de lenguas cooficiales',st:'pendiente',stt:'No está en producción',
  blurb:'Detecta si un ticket llega en catalán, gallego, euskera o valenciano, traduce el hilo para el agente y devuelve su respuesta en la lengua del cliente.',
  stack:['n8n','Claude','Zendesk','Slack con filtro anti-repetición'],
  facts:[['4','lenguas cooficiales'],['+2','aranés e inglés'],['Slack','aviso con filtro anti-repetición']],
